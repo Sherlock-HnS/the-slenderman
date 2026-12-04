@@ -270,7 +270,7 @@ if CLIENT then
 
         local ply = LocalPlayer()
         local pillentity = LocalPlayer().pk_pill_ent
-        if !IsValid(pillentity) then return end
+        if !IsValid(pillentity) or !pillentity.GetPuppet then return end
 
         local puppet = pillentity:GetPuppet()
         if !IsValid(puppet) then return end
